@@ -275,6 +275,15 @@ a {
 .pc-row:first-child { border-top: 0; }
 .pc-row strong { color: var(--brown); }
 .pc-row span.sub { color: var(--muted); font-size: 13px; font-weight: normal; }
+.pc-row-ig { align-items: flex-start; }
+.pc-ig-metrics {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1px;
+  text-align: right;
+  line-height: 1.25;
+}
 
 .pc-btn {
   width: 100%;
@@ -1085,9 +1094,12 @@ a.sp-card:hover .brand-logo { opacity: 1; }
               <strong>Newsletter <span class="sub">· AI Strategy &amp; Execution</span></strong>
               <span><strong>16K+</strong> <span class="sub">subscribers</span></span>
             </div>
-            <div class="pc-row">
+            <div class="pc-row pc-row-ig">
               <strong><a href="https://www.instagram.com/sannjana_gowda/" target="_blank" rel="noopener noreferrer">Instagram</a></strong>
-              <span><strong>1,456</strong> <span class="sub">@sannjana_gowda</span></span>
+              <span class="pc-ig-metrics">
+                <span><strong>4,223</strong> <span class="sub">@sannjana_gowda</span></span>
+                <span class="sub">654K impressions · 30 days</span>
+              </span>
             </div>
           </div>
           <a class="btn btn-dark pc-btn" href="mailto:techwithsanjanagowda@gmail.com?subject=Brand%20Partnership%20Brief%20%E2%80%94%20Sanjana%20Gowda">Email a brief</a>
